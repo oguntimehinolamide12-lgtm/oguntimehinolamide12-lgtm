@@ -1,4 +1,4 @@
- Hey, I'm Olamide
+Hey, I'm Olamide
 
 I'm a developer in Abuja, Nigeria. Most of what I build these days, I build with AI tools: I'll get a model to draft the UI or the logic, then go through it line by line, fix what's broken and clean up what's messy. Along the way I've gotten pretty good at spotting where models go wrong, which is a big part of what I do now.
 
@@ -11,13 +11,15 @@ What I spend my time on
 
 Tools I use
 
-Python, JavaScript, HTML/CSS, Git, Ollama, LangChain
+Rust, TypeScript, Python, JavaScript, React, HTML/CSS, Git, SQLite, Ollama, LangChain
 
 Projects
 
+- [Photon](https://github.com/oguntimehinolamide12-lgtm/photon): a lightweight desktop application framework in Rust (Electron/Tauri-class alternative) with its own scripting language, AlloyScript — thick Rust daemon, thin web UI, AI agent orchestration built in
 - [DEX](https://hark.site/s/0a14d038-2c85-4eca-b59a-57ef5839f128?hark_region=us): websites, apps and automations for small businesses in Nigeria
 
-More going up soon. Check the pinned repos.
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=oguntimehinolamide12-lgtm&show_icons=true&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=oguntimehinolamide12-lgtm&layout=compact&hide_border=true)
 
 Contact
 
